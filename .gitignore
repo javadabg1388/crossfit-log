@@ -1,2 +1,4 @@
 app_src.html
-encrypt.pydeploy.py
+deploy.py
+encrypt.py
+__pycache__/
