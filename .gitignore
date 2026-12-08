@@ -1,4 +1,5 @@
 app_src.html
+guide.js
 deploy.py
 encrypt.py
 __pycache__/
